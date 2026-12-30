@@ -1,0 +1,10 @@
+*.pcap*
+*.ova
+*.vdi
+*.vmdk
+*.key
+*.pem
+.env*
+config.xml
+private/
+__pycache__/
